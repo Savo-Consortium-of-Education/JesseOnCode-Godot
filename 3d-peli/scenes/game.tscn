@@ -9,6 +9,12 @@ size = Vector3(1, 1, 0.97509766)
 
 [sub_resource type="BoxMesh" id="BoxMesh_0ptsd"]
 
+[sub_resource type="LabelSettings" id="LabelSettings_lnu2h"]
+font_size = 40
+
+[sub_resource type="LabelSettings" id="LabelSettings_0ptsd"]
+font_size = 40
+
 [node name="Root" type="Node3D" unique_id=1468237077]
 
 [node name="GameManager" type="Node" parent="." unique_id=1180487249]
@@ -28,7 +34,7 @@ mesh = SubResource("BoxMesh_0ptsd")
 transform = Transform3D(0.9985033, 0, 0.054690763, 0, 1, 0, -0.054690763, 0, 0.9985033, 0, 0, 0)
 
 [node name="Camera3D" type="Camera3D" parent="CameraPivot" unique_id=540811524]
-transform = Transform3D(-0.99974215, 0, 0.02270995, 0, 1, 0, -0.02270995, 0, -0.99974215, 0.3828354, 4.928, -23.484524)
+transform = Transform3D(-0.99974215, 0, 0.02270995, 0, 1, 0, -0.02270995, 0, -0.99974215, -0.03142345, 4.928, -15.921293)
 script = ExtResource("1_yqjtg")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=711731316]
@@ -374,3 +380,20 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17725205, 5.5, 1.2823539)
 
 [node name="Block112" parent="Tower" unique_id=1371067919 instance=ExtResource("1_uwrxv")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17725205, 6.5, 1.2823539)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1710448881]
+
+[node name="ScoreLabel" type="Label" parent="CanvasLayer" unique_id=226472575]
+unique_name_in_owner = true
+offset_right = 156.0
+offset_bottom = 23.0
+text = "Score: 0"
+label_settings = SubResource("LabelSettings_lnu2h")
+
+[node name="ProjectileLabel" type="Label" parent="CanvasLayer" unique_id=1987797689]
+unique_name_in_owner = true
+offset_top = 40.0
+offset_right = 245.0
+offset_bottom = 95.0
+text = "Projectiles: 3"
+label_settings = SubResource("LabelSettings_0ptsd")

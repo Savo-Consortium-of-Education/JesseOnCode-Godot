@@ -8,7 +8,7 @@ albedo_color = Color(1, 1, 0, 1)
 [sub_resource type="SphereShape3D" id="SphereShape3D_lnu2h"]
 
 [node name="Projectile" type="RigidBody3D" unique_id=1888452917]
-mass = 50.0
+mass = 100.0
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=2912825]
 mesh = SubResource("SphereMesh_yqjtg")

@@ -13,12 +13,8 @@ extends Camera3D
 var pitch := 0.0
 var shake_amount := 0.0
 @onready var start_position := position
+@onready var projectile_label: Label = %ProjectileLabel
 
-var projectile = preload("res://scenes/projectile.tscn")
-
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
@@ -34,7 +30,18 @@ func _process(delta: float) -> void:
 		0
 	)
 
+var projectile = preload("res://scenes/projectile.tscn")
+const max_projectiles = 3;
+var current_projectiles = max_projectiles;
+
 func fire():
+	# early out if there are no projectiles left
+	if current_projectiles <= 0:
+		return
+	# substrack one from the amount of projectiles
+	current_projectiles -= 1
+	projectile_label.text = "Projectiles: " + str(current_projectiles)
+	
 	# Instantiate projectile
 	var p = projectile.instantiate()
 	
@@ -46,7 +53,7 @@ func fire():
 	
 	# Calculate the direction and apply impulse force
 	var direction = -global_transform.basis.z.normalized()
-	const force = 800
+	const force = 1500
 	
 	p.apply_central_impulse(direction * force)
 
