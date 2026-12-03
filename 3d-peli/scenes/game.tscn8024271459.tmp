@@ -1,0 +1,115 @@
+[gd_scene format=3 uid="uid://chm11cvfh8o0j"]
+
+[ext_resource type="PackedScene" uid="uid://butr5gdrcujwh" path="res://scenes/block.tscn" id="1_uwrxv"]
+[ext_resource type="Script" uid="uid://cmfy162o23wr8" path="res://scripts/camera.gd" id="1_yqjtg"]
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_58jbn"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_0ptsd"]
+
+[node name="Root" type="Node3D" unique_id=1468237077]
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=540811524]
+transform = Transform3D(-0.9997421, 0, 0.022709953, 0, 1, 0, -0.022709953, 0, -0.9997421, 0.18652916, 4.2992244, -19.773926)
+script = ExtResource("1_yqjtg")
+
+[node name="Floor" type="StaticBody3D" parent="." unique_id=838335841]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor" unique_id=1561235568]
+shape = SubResource("WorldBoundaryShape3D_58jbn")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Floor/CollisionShape3D" unique_id=1818961267]
+transform = Transform3D(20, 0, 0, 0, 1, 0, 0, 0, 20, 0, -0.5, -0.108698845)
+mesh = SubResource("BoxMesh_0ptsd")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=711731316]
+transform = Transform3D(0.84281474, -0.53566444, 0.052221034, -0.009565399, 0.082104504, 0.99657786, -0.5381189, -0.84042996, 0.06407504, -0.05932331, 10.806099, 0)
+
+[node name="DirectionalLight3D2" type="DirectionalLight3D" parent="." unique_id=1250821688]
+transform = Transform3D(-0.8293817, 0.5018333, -0.2455389, 0.5309195, 0.8447887, -0.06675821, 0.17392701, -0.18572941, -0.9670853, -13.124629, 10.247067, -14.6814995)
+
+[node name="Blocks" type="Node" parent="." unique_id=1400007362]
+
+[node name="Block" parent="Blocks" unique_id=1243392182 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17725205, 0.5, 0.28235388)
+
+[node name="Block2" parent="Blocks" unique_id=295290352 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17725205, 1.5, 0.28235388)
+
+[node name="Block3" parent="Blocks" unique_id=549148380 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17725205, 2.5, 0.28235388)
+
+[node name="Block4" parent="Blocks" unique_id=1197461437 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17725205, 3.5, 0.28235388)
+
+[node name="Block5" parent="Blocks" unique_id=1943698853 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17725205, 4.5, 0.28235388)
+
+[node name="Block6" parent="Blocks" unique_id=1472838430 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17725205, 5.5, 0.28235388)
+
+[node name="Block7" parent="Blocks" unique_id=1729889100 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17725205, 6.5, 0.28235388)
+
+[node name="Block8" parent="Blocks" unique_id=1935565349 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.82274795, 0.5, 0.28235388)
+
+[node name="Block9" parent="Blocks" unique_id=489137444 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.82274795, 1.5, 0.28235388)
+
+[node name="Block10" parent="Blocks" unique_id=1645714489 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.82274795, 2.5, 0.28235388)
+
+[node name="Block11" parent="Blocks" unique_id=744330583 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.82274795, 3.5, 0.28235388)
+
+[node name="Block12" parent="Blocks" unique_id=303190876 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.82274795, 4.5, 0.28235388)
+
+[node name="Block13" parent="Blocks" unique_id=1896156169 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.82274795, 5.5, 0.28235388)
+
+[node name="Block14" parent="Blocks" unique_id=1177348475 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.82274795, 6.5, 0.28235388)
+
+[node name="Block15" parent="Blocks" unique_id=1049814146 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.82274795, 0.5, -0.7176461)
+
+[node name="Block16" parent="Blocks" unique_id=2111186465 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.82274795, 1.5, -0.7176461)
+
+[node name="Block17" parent="Blocks" unique_id=2035365154 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.82274795, 2.5, -0.7176461)
+
+[node name="Block18" parent="Blocks" unique_id=1355393998 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.82274795, 3.5, -0.7176461)
+
+[node name="Block19" parent="Blocks" unique_id=88812436 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.82274795, 4.5, -0.7176461)
+
+[node name="Block20" parent="Blocks" unique_id=2137715641 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.82274795, 5.5, -0.7176461)
+
+[node name="Block21" parent="Blocks" unique_id=494827775 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.82274795, 6.5, -0.7176461)
+
+[node name="Block22" parent="Blocks" unique_id=507918537 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17725205, 0.5, -0.7176461)
+
+[node name="Block23" parent="Blocks" unique_id=1116782599 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17725205, 1.5, -0.7176461)
+
+[node name="Block24" parent="Blocks" unique_id=2141456605 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17725205, 2.5, -0.7176461)
+
+[node name="Block25" parent="Blocks" unique_id=1590582018 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17725205, 3.5, -0.7176461)
+
+[node name="Block26" parent="Blocks" unique_id=755204334 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17725205, 4.5, -0.7176461)
+
+[node name="Block27" parent="Blocks" unique_id=126986017 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17725205, 5.5, -0.7176461)
+
+[node name="Block28" parent="Blocks" unique_id=1083654774 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17725205, 6.5, -0.7176461)

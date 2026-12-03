@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://nr5schmdvtdl"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_yqjtg"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3gtdk"]
+albedo_color = Color(1, 1, 0, 1)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_lnu2h"]
+
+[node name="Projectile" type="RigidBody3D" unique_id=1888452917]
+mass = 50.0
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=2912825]
+mesh = SubResource("SphereMesh_yqjtg")
+surface_material_override/0 = SubResource("StandardMaterial3D_3gtdk")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1145590480]
+shape = SubResource("SphereShape3D_lnu2h")

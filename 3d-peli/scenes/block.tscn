@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://butr5gdrcujwh"]
+
+[ext_resource type="Script" uid="uid://birhp4lcc0alq" path="res://scripts/block.gd" id="1_8r6n6"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_8sqlp"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_uwrxv"]
+albedo_color = Color(0.44308856, 0.6817344, 1, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0ptsd"]
+
+[node name="Block" type="RigidBody3D" unique_id=1243392182]
+script = ExtResource("1_8r6n6")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1196890225]
+mesh = SubResource("BoxMesh_8sqlp")
+surface_material_override/0 = SubResource("StandardMaterial3D_uwrxv")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=135266287]
+shape = SubResource("BoxShape3D_0ptsd")
